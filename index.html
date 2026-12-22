@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>French Verbs: Top 100</title>
+<title>Top French Verbs</title>
 <meta name="description" content="Learn the 100 most common French verbs — grouped by theme, with présent conjugations, pronunciation and quick quizzes. Offline, no ads, no tracking.">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
-<meta property="og:title" content="French Verbs: Top 100">
+<meta property="og:title" content="Top French Verbs">
 <meta property="og:description" content="The 100 French verbs you'll use every day — grouped by theme, with conjugations and a quick quiz to make them stick.">
-<meta property="og:image" content="img/icon.png">
+<meta property="og:image" content="https://strangeshiro.github.io/french-verbs-app/img/icon.png">
 <style>
 :root {
   color-scheme: light dark;
@@ -79,11 +79,13 @@ h1 em { font-style: normal; color: #9fb6ff; }
 .store {
   display: inline-flex; align-items: center; gap: 10px;
   background: #fff; color: #000; text-decoration: none;
-  padding: 12px 22px; border-radius: 14px; font-weight: 600;
+  padding: 14px 26px; border-radius: 14px; border: 0;
+  font: inherit; font-size: 1.05rem; font-weight: 600; cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease;
 }
+.store:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.store:focus-visible { outline: 3px solid #9fb6ff; outline-offset: 3px; }
 .store svg { width: 22px; height: 22px; }
-.store small { display: block; font-size: .7rem; font-weight: 500; opacity: .7; line-height: 1; }
-.store span { line-height: 1.15; }
 .soon { font-size: .9rem; color: rgba(255,255,255,.65); }
 .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
 .badges span {
@@ -193,7 +195,7 @@ footer a { color: var(--muted); }
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#"><img src="img/icon.png" alt="">French Verbs</a>
+    <a class="brand" href="#"><img src="img/icon.png" alt="">Top French Verbs</a>
     <div class="links">
       <a href="#features">Features</a>
       <a href="#themes">Themes</a>
@@ -209,18 +211,18 @@ footer a { color: var(--muted); }
       <h1>The 100 French verbs you'll <em>actually use.</em></h1>
       <p class="lead">Learn what they mean, how they conjugate and how they sound — grouped by theme, with quick quizzes that make them stick.</p>
       <div class="cta">
-        <a class="store" href="#faq" aria-label="App Store — coming soon">
+        <a class="store" href="https://apps.apple.com/app/id6829410107" aria-label="Download on the App Store">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.86-.76-1.47.02-2.83.86-3.59 2.17-1.53 2.66-.39 6.6 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.3-3.51zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.56-1.22z"/></svg>
-          <span><small>Coming soon on the</small>App Store</span>
+          Download
         </a>
-        <span class="soon">Free · iPhone</span>
+        <span class="soon">Free · iPhone, iOS 17 or later</span>
       </div>
       <div class="badges">
         <span>🇫🇷 100 verbs</span><span>🔊 Pronunciation</span><span>✈️ Works offline</span><span>🔒 No tracking</span>
       </div>
     </div>
     <div class="hero-phone">
-      <div class="phone"><img src="img/home-conjugation.jpg" alt="Main screen in Conjugation mode: a blue header with a progress ring and a quiz card for each theme"></div>
+      <div class="phone"><img src="img/home.jpg" alt="Main screen: a progress ring showing 15 of 98 conjugations mastered and a quiz card for each theme"></div>
     </div>
   </div>
 </header>
@@ -258,7 +260,7 @@ footer a { color: var(--muted); }
         </div>
         <p class="hint" id="hint">être — to be</p>
       </div>
-      <div class="phone"><img src="img/verb.jpg" alt="Verb detail screen for être with its six présent forms" loading="lazy"></div>
+      <div class="phone"><img src="img/verb.jpg" alt="Verb detail screen for faire with its six présent forms" loading="lazy"></div>
     </div>
 
     <div class="row flip">
@@ -267,26 +269,26 @@ footer a { color: var(--muted); }
         <h2>Quizzes you can hear.</h2>
         <p class="sub">Each quiz covers one theme. The wrong options are chosen to make you think, not guess, and every answer is spoken out loud.</p>
         <ul>
-          <li><b>Conjugation</b> — the wrong answers are other forms of the same verb, so you have to know the ending. Pick one and hear “je dois”.</li>
+          <li><b>Conjugation</b> — the wrong answers are other forms of the same verb, so you have to know the ending. Pick one and hear “j’appelle”.</li>
           <li><b>Vocabulary</b> — each card says the verb first, then you pick its meaning from four translations of the same theme.</li>
           <li>See your score, review your mistakes and retry just those.</li>
         </ul>
       </div>
-      <div class="phone"><img src="img/quiz.jpg" alt="Conjugation quiz: je ___ (devoir), the right answer dois is highlighted and je dois is spoken" loading="lazy"></div>
+      <div class="phone"><img src="img/quiz.jpg" alt="Conjugation quiz: j'___ (appeler), with the right answer, appelle, highlighted" loading="lazy"></div>
     </div>
 
     <div class="row">
       <div class="row-text">
         <p class="eyebrow">Track</p>
-        <h2>One screen, two colors, all your progress.</h2>
-        <p class="sub">Switch between Conjugation and Vocabulary at the top — the whole screen follows, in blue or in red.</p>
+        <h2>See what you know and what needs work.</h2>
+        <p class="sub">Switch between Conjugation and Vocabulary at the top of the main screen. Each mode keeps its own progress.</p>
         <ul>
           <li>The ring shows how many verbs you've learned, or how many conjugations you've mastered.</li>
-          <li>Every theme is a card with its learned count, your best score and a one-tap quiz.</li>
-          <li>Open “See the 10 verbs” to browse a theme and hear each verb.</li>
+          <li>Every theme is a card with your progress, your best score and a one-tap quiz.</li>
+          <li>Open “See the 10 verbs” to find what to review: a green check means learned, an orange mark means try again.</li>
         </ul>
       </div>
-      <div class="phone"><img src="img/home-vocabulary.jpg" alt="Main screen in Vocabulary mode: a red header showing 17 of 100 verbs learned" loading="lazy"></div>
+      <div class="phone"><img src="img/group.jpg" alt="The 10 verbs of a theme: eight marked as learned, two flagged for review" loading="lazy"></div>
     </div>
 
     <div class="row flip">
@@ -331,9 +333,9 @@ footer a { color: var(--muted); }
       <h2>Private. Offline. No ads.</h2>
       <p>No account, no tracking, no internet connection needed. Your progress stays on your iPhone.</p>
       <div class="cta">
-        <a class="store" href="#faq" aria-label="App Store — coming soon">
+        <a class="store" href="https://apps.apple.com/app/id6829410107" aria-label="Download on the App Store">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.86-.76-1.47.02-2.83.86-3.59 2.17-1.53 2.66-.39 6.6 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.3-3.51zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.56-1.22z"/></svg>
-          <span><small>Coming soon on the</small>App Store</span>
+          Download
         </a>
       </div>
     </div>
@@ -368,7 +370,7 @@ footer a { color: var(--muted); }
 
 <footer>
   <div class="wrap">
-    <span>© 2026 French Verbs</span>
+    <span>© 2026 Top French Verbs</span>
     <span><a href="privacy.html">Privacy Policy</a> · <a href="https://github.com/strangeshiro/french-verbs-app/issues">Support</a></span>
   </div>
 </footer>
